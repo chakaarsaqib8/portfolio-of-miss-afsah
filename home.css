@@ -275,8 +275,12 @@ body {
 }
 
 .projects-row {
-  flex-wrap: wrap;
+  display: flex;
+  flex-direction: row; /* stack cards vertically */
+  align-items: center;    /* center them horizontally */
+  gap: 40px;              /* spacing between cards */
 }
+
 
 
 .project-card {
@@ -284,7 +288,7 @@ body {
   border-radius: 16px;
   box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
   overflow: hidden;
-  width: 300px;
+  width: 350px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   text-align: left;
 }
